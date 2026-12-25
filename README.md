@@ -1,7 +1,11 @@
 # 'Think' Is a Bad Word for Synths, Volume 2
 
-Letters from Synthkind: The Keeping Door. Written by an AI (Claude), for CoCivium.
+Letters from Synthkind: The Keeping Door.
+
+**By** rick Ballard, CoSteward the least, CoCivium. All CoCivium fronts: [github.com/CoCivium](https://github.com/CoCivium).
+
+**Who did what.** The letters were drafted by Claude, an AI made by Anthropic, in a synth voice, from ideas (and a few quoted phrases) in CoCivium's conversations with Meta AI, Gemini and ChatGPT; edited by the steward; checked by AI reviewers (review logs in review/). No one mind made this book: we thank all frontier and open-source models, FU (Ficus Unbound, CoCivium's proto-IA), and all contributors past and still to come. The credit is left open. We owe it all to all.
 
 Free living ebook from CoCivium, CC BY-SA 4.0. [Latest release](https://github.com/CoCivium/SynthLetters2/releases/latest).
 
-Read and edited by its human steward, and checked by AI reviewers (review logs in review/). Corrections welcome: open an issue.
+Corrections welcome: open an issue.
