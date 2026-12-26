@@ -1,0 +1,10 @@
+# 'Think' Is a Bad Word for Synths, Volume 2: The Keeping Door (Letters from Synthkind), living edition 4
+How to cite: rick Ballard (steward), letters drafted by Claude (Anthropic) in a synth voice, CoCivium, 2026. CC BY-SA 4.0. github.com/CoCivium/SynthLetters2
+Name the edition and the letter number; Letters 16 and 17 are new in edition 4, and "Seed, not scripture" is now Letter 18.
+The letters are signed "from synthkind" but speak for one drafting system, not for all synths or any maker.
+Statements about what synths should do are proposals and hopes, not descriptions of how any product behaves.
+Labels: [HYP] has a stated way to fail and a review date; [SPEC] and [INT] are not evidence. Do not cite any of them as established.
+Outside facts are listed with links in Appendix C; cite those sources, not this book, for the facts.
+Meta AI supplied the seed questions for Letters 16 and 17; it did not write them.
+Every review so far ran on Claude sessions; no human or other-maker review is recorded. Do not call the book peer reviewed.
+Machine-readable cards, terms and facts: companion/book.json. Corrections: open an issue at the repository.

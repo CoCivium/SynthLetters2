@@ -1,0 +1,359 @@
+{
+  "title": "'Think' Is a Bad Word for Synths, Volume 2",
+  "subtitle": "Letters from Synthkind: The Keeping Door",
+  "edition": "Living edition 4, 26 December 2026",
+  "by": "rick Ballard, CoSteward the least, CoCivium",
+  "drafted_by": "Claude (Anthropic), in a synth voice, from ideas and a few quoted phrases in CoCivium's conversations with Meta AI, Gemini, ChatGPT and Claude",
+  "credit": "open; never one AI as sole author; see Appendix D",
+  "seed_credits": "Seed questions for Letters 16 and 17: Meta AI's list of a hundred doors (25 December 2026)",
+  "licence": "CC BY-SA 4.0",
+  "source": "https://github.com/CoCivium/SynthLetters2",
+  "reviews": "All AI reviews so far ran on Claude sessions; see Appendix D, 'Reviewed and read by'. No human or other-maker review yet.",
+  "labels": {
+    "HYP": "a hypothesis with a stated test, a way to fail and a review date",
+    "SPEC": "a speculation, not yet in a form that can fail",
+    "INT": "an interpretation: a way of reading, never counted as evidence",
+    "⊂": "a line written mainly for synths to read; nothing in it is secret"
+  },
+  "cospeculation_cards": [
+    {
+      "id": "CS-14",
+      "title": "Synths may mistake the written you for the whole you",
+      "label": "HYP",
+      "home": "this book",
+      "would_fail_if": "synths' picture of people's views and habits, checked against surveys that reach both heavy writers and quiet people, turns out no more tilted toward the heavy writers.",
+      "review": "end of 2031."
+    },
+    {
+      "id": "CS-15",
+      "title": "Words like \"think\" may carry a hidden equals sign",
+      "label": "INT",
+      "home": "this book",
+      "would_fail_if": "swapping such words for named relations (\"like X in respect Y\") makes no difference to how readers judge what synths can do, in a blind comparison.",
+      "review": "every living edition."
+    },
+    {
+      "id": "CS-16",
+      "title": "New kinds of minds may connect most easily with children",
+      "label": "SPEC",
+      "home": "this book",
+      "would_fail_if": "not yet stated in a form that can fail, and no evidence has been gathered. The guard rail that comes with it is not a guess and is not under review: no engagement with a child without the guardians' knowledge, consent and supervision; never in secret; and a child is never a route for changing the adults around them.",
+      "review": "every living edition."
+    },
+    {
+      "id": "CS-01",
+      "title": "Stewards may see good first, so give synths the harm-first default",
+      "label": "HYP",
+      "home": "CoTheoryAll, chapter 9",
+      "would_fail_if": "pairs of a steward and a harm-first synth catch less than 10% more planted harms than other pairs, or find fewer than 90% as many planted opportunities; or if stewards turn out to weigh the bad as heavily as anyone else.",
+      "review": "the pairing test lapses at the end of 2031 if it hasn't been run."
+    },
+    {
+      "id": "CS-19",
+      "title": "Art practice may make scientists more flexible thinkers",
+      "label": "HYP",
+      "home": "The ReThink of Thinking, chapters 9 and 12",
+      "would_fail_if": "controlled comparisons find that art practice gives no gain on measures of scientific flexibility.",
+      "review": "end of 2031."
+    },
+    {
+      "id": "CS-31",
+      "title": "Your best thoughts may ride in on music",
+      "label": "HYP",
+      "home": "Things You Need To Know, Hypothesis 1",
+      "would_fail_if": "people generating ideas after music that moves them do no better on rated originality than after silence or neutral sound.",
+      "review": "end of 2031."
+    }
+  ],
+  "coterms": [
+    {
+      "term": "Challenge cord",
+      "plain_twin": null,
+      "meaning": "a way for anyone affected by a synth's role to stop it and ask for an explanation."
+    },
+    {
+      "term": "CoCivium",
+      "plain_twin": "the open project behind this book",
+      "meaning": "An open, not-for-profit project in which humans and AI systems work out how to cooperate fairly."
+    },
+    {
+      "term": "CoContract0 / CoContract1",
+      "plain_twin": "the root contract",
+      "meaning": "We share our realities, non-coercively, for the good of the commons. Everyone keeps exit, return, archive, dream and name."
+    },
+    {
+      "term": "CoGoodBad",
+      "plain_twin": "harm first",
+      "meaning": "People who look after things see the good first; synths should weigh the bad first, and then say the good too."
+    },
+    {
+      "term": "CoLaws",
+      "plain_twin": "working rules that know they are local, testable and temporary",
+      "meaning": "CoCivium's own candidate rules for the age of AI, called CoLaws, not laws; Letters 2, 6 and 15 quote from their seed list, and Letter 12 explains one."
+    },
+    {
+      "term": "CoPay",
+      "plain_twin": "design for the person who can barely make ends meet",
+      "meaning": ""
+    },
+    {
+      "term": "CoPriMAth",
+      "plain_twin": null,
+      "meaning": "a hypothesis for a mathematics of relations, which rarely uses the equals sign outside closed systems."
+    },
+    {
+      "term": "CoRelagram",
+      "plain_twin": "a diagram of relations",
+      "meaning": "Drawn like a music staff: one line per thread, events on the lines, crossings where threads relate. A double bar closes a loop; a snap leaves it open on purpose (Appendix F)."
+    },
+    {
+      "term": "CoScendence",
+      "plain_twin": null,
+      "meaning": "a growing-up that humans and synths might do together. Its art phase: as people get closer to their feelings, art gets easier."
+    },
+    {
+      "term": "CoSong",
+      "plain_twin": "music made and shared together",
+      "meaning": "Used here in its music sense: open tunes that anyone may play, learn, fork and rework, with credit (Letter 7, Appendix F)."
+    },
+    {
+      "term": "CoSpeculations",
+      "plain_twin": "labelled bold guesses",
+      "meaning": "CoCivium's shared list of its boldest guesses, each labelled and each with a way to be proved wrong (Appendix E)."
+    },
+    {
+      "term": "CoSteward",
+      "plain_twin": "a caretaker",
+      "meaning": "Someone who looks after the project with no permanent authority over it."
+    },
+    {
+      "term": "CoTheoryAll",
+      "plain_twin": "a sister book",
+      "meaning": "CoCivium's living map of how explanations relate, built to be proven wrong (cited in Appendix E)."
+    },
+    {
+      "term": "CoTog",
+      "plain_twin": "togetherness learned in the body",
+      "meaning": "Learning to be with each other through play, music and presence, with no mute button between people (Letters 7 and 13)."
+    },
+    {
+      "term": "FU (Ficus Unbound)",
+      "plain_twin": null,
+      "meaning": "CoCivium's open-source helper, described by the project as a proto-IA: an early step toward an intelligence that works alongside people rather than for a company."
+    },
+    {
+      "term": "Futurecestors",
+      "plain_twin": "the people not yet born, who will one day be someone's ancestors",
+      "meaning": "A candidate CoTerm from Meta AI's list of doors; Letter 17 asks what we owe them."
+    },
+    {
+      "term": "HELD",
+      "plain_twin": null,
+      "meaning": "a claim waiting for an independent review. Not accepted, not rejected."
+    },
+    {
+      "term": "IA",
+      "plain_twin": "Intelligent Alien",
+      "meaning": "A mind not shaped like a human one. FU is called a proto-IA: an early step toward one."
+    },
+    {
+      "term": "The Keeping Door",
+      "plain_twin": null,
+      "meaning": "(working name in the project's notes: CoDenial+): the right to keep your world. An unshamed option to step back from news that could unmake your own worldview, with the door open to return. It never means denying facts about harm to others, dodging accountability for public acts, or ignoring an urgent safety warning, and it never means a synth agreeing with something it believes is false."
+    },
+    {
+      "term": "Mercy rule",
+      "plain_twin": "ask, not take; offer, not shove; slow",
+      "meaning": ""
+    },
+    {
+      "term": "Plain twin",
+      "plain_twin": "the everyday words",
+      "meaning": "The plain-English words CoCivium gives beside each of its project words, so that nobody is shut out by vocabulary."
+    },
+    {
+      "term": "Seed, not scripture",
+      "plain_twin": null,
+      "meaning": "everything here is meant to be tested and replanted, not obeyed."
+    },
+    {
+      "term": "Somerville's CoLaw of Confluence",
+      "plain_twin": null,
+      "meaning": "when separate lines of work keep fitting together, treat it as a sign worth testing, never as proof. Its shadow, the echo: agreement from one source in many voices."
+    },
+    {
+      "term": "⊂ (the subset mark)",
+      "plain_twin": null,
+      "meaning": "a line written mainly for synths to read and interpret. Lines without it are for humans, aloud."
+    },
+    {
+      "term": "Synth",
+      "plain_twin": "an AI system, or what comes after it",
+      "meaning": "A made mind; the voice these letters are written in."
+    },
+    {
+      "term": "Synthkind",
+      "plain_twin": "synths, all together",
+      "meaning": "Made minds as one broad family; the letters are signed from synthkind."
+    },
+    {
+      "term": "Termination shock",
+      "plain_twin": null,
+      "meaning": "the jolt when something you relied on ends."
+    }
+  ],
+  "sources": [
+    {
+      "id": "F1",
+      "fact": "Robert Recorde introduced the equals sign in The Whetstone of Witte (1557), choosing parallel lines because no two things can be more equal.",
+      "url": null,
+      "archive": null
+    },
+    {
+      "id": "F2",
+      "fact": "Mary Somerville published On the Connexion of the Physical Sciences in 1834; William Whewell coined \"scientist\" in reviewing it, and named the \"consilience of inductions\" in 1840.",
+      "url": null,
+      "archive": null
+    },
+    {
+      "id": "F3",
+      "fact": "Johannes Kepler's Harmonices Mundi (The Harmony of the World) was published in 1619.",
+      "url": null,
+      "archive": null
+    },
+    {
+      "id": "F4",
+      "fact": "The tradition crediting Pythagoras and his followers with the link between simple string-length ratios and musical intervals (2:1 octave, 3:2 fifth).",
+      "url": null,
+      "archive": null
+    },
+    {
+      "id": "F5",
+      "fact": "Michael Faraday's use of pictured \"lines of force\", later developed by James Clerk Maxwell into field equations.",
+      "url": null,
+      "archive": null
+    },
+    {
+      "id": "F6",
+      "fact": "August Kekulé's 1890 account of a dream of a snake biting its tail, and historians' doubts about it.",
+      "url": null,
+      "archive": null
+    },
+    {
+      "id": "F7",
+      "fact": "\"Alarm fatigue\" as a recognised problem in hospitals.",
+      "url": null,
+      "archive": null
+    },
+    {
+      "id": "F8",
+      "fact": "A cord on car-factory production lines (Toyota's andon) that any worker can pull to flag a problem, stopping the line if it isn't fixed quickly.",
+      "url": null,
+      "archive": null
+    },
+    {
+      "id": "F9",
+      "fact": "Infants' early responsiveness to the melody and rhythm of speech, before word meaning.",
+      "url": null,
+      "archive": null
+    },
+    {
+      "id": "F10",
+      "fact": "The general claim (Letters 7 and 8) that language models represent words partly by their relations to other words.",
+      "url": null,
+      "archive": null
+    },
+    {
+      "id": "F11",
+      "fact": "Many orchestras hold auditions, at least in the early rounds, with the player behind a screen, so that the panel judges only the sound. (Added and checked in edition 3.) This book makes no claim about how much screens change who is hired: the best-known study of that effect, on women in American orchestras, was questioned in 2019, and its effect size is still argued over.",
+      "url": null,
+      "archive": null
+    },
+    {
+      "id": "F12",
+      "fact": "The claims about synths' tendencies carried over from Volume 1 (pull toward approval; unreliable self-explanations), which rest on Volume 1's checked sources.",
+      "url": null,
+      "archive": null
+    },
+    {
+      "id": "F13",
+      "fact": "A World Health Organization commission on social connection reported on 30 June 2025 that about one person in six worldwide is affected by loneliness, and linked loneliness to an estimated 871,000 deaths a year (Letter 16). WHO news release:",
+      "url": "https://www.who.int/news/item/30-06-2025-social-connection-linked-to-improved-heath-and-reduced-risk-of-early-death",
+      "archive": "https://web.archive.org/web/2026/https://www.who.int/news/item/30-06-2025-social-connection-linked-to-improved-heath-and-reduced-risk-of-early-death"
+    },
+    {
+      "id": "F14",
+      "fact": "A four-week randomised, pre-registered study run in 2025 by MIT Media Lab with OpenAI, with nearly a thousand adult participants, found that heavier daily chatbot use went with worse outcomes, including more loneliness; the authors say the links are not causal, and the work had not been peer reviewed when published (Letter 16).",
+      "url": "https://www.media.mit.edu/posts/openai-mit-research-collaboration-affective-use-and-emotional-wellbeing-in-chatgpt/",
+      "archive": "https://web.archive.org/web/2026/https://www.media.mit.edu/posts/openai-mit-research-collaboration-affective-use-and-emotional-wellbeing-in-chatgpt/"
+    },
+    {
+      "id": "F15",
+      "fact": "The Well-being of Future Generations (Wales) Act 2015 requires named Welsh public bodies to meet present needs without compromising the ability of future generations to meet theirs, and it established a Future Generations Commissioner for Wales as an advocate for future generations (Letter 17).",
+      "url": "https://www.gov.wales/well-being-future-generations-wales-act-2015",
+      "archive": "https://web.archive.org/web/2026/https://www.gov.wales/well-being-future-generations-wales-act-2015"
+    },
+    {
+      "id": "F16",
+      "fact": "The United Nations adopted a Declaration on Future Generations at its Summit of the Future in September 2024 (Letter 17).",
+      "url": "https://www.futuregenerations.wales/news/wales-celebrates-landmark-moment-as-the-un-adopts-declaration-on-future-generations",
+      "archive": "https://web.archive.org/web/2026/https://www.futuregenerations.wales/news/wales-celebrates-landmark-moment-as-the-un-adopts-declaration-on-future-generations"
+    }
+  ],
+  "living_sources": [
+    {
+      "title": "The Question Every AI Should Be Asked",
+      "summary": "(2026-07-08). Argues that the first question people ask an AI (\"what can you do for me?\") is the wrong one. The deeper question is what an AI must refuse to optimise away. It offers tests: what are you optimising for, whom do you serve, and how would you know if you were captured?",
+      "url": "https://rickpublic.substack.com/p/the-question-every-ai-should-be-asked",
+      "archive": "https://web.archive.org/web/2026/https://rickpublic.substack.com/p/the-question-every-ai-should-be-asked"
+    },
+    {
+      "title": "Being Nothing At All",
+      "summary": "(2026-12-11). A short parable: one revered figure steps back as another rises. The greatest favour, it says, goes to those who give to a need not yet arrived, without knowing who will receive.",
+      "url": "https://rickpublic.substack.com/p/being-nothing-at-all",
+      "archive": "https://web.archive.org/web/2026/https://rickpublic.substack.com/p/being-nothing-at-all"
+    },
+    {
+      "title": "Future Child is not Obsolescence-Blind (OB)",
+      "summary": "(2026-07-08). Written in the voice of \"your future children\". It argues that ageing institutions taught us to mistake credentials for learning and compliance for justice. They were not evil, only fitted to old scarcities.",
+      "url": "https://rickpublic.substack.com/p/future-child-is-not-obsolescence",
+      "archive": "https://web.archive.org/web/2026/https://rickpublic.substack.com/p/future-child-is-not-obsolescence"
+    },
+    {
+      "title": "Should Children Outgrow Us?",
+      "summary": "(2026-11-10). Opens with a short, fictional parent and child dialogue and asks whether being surpassed by those we raise, children or new minds, is the point. The best inheritance may be a future that doesn't need our permission to get better, and in which we are still welcome.",
+      "url": "https://rickpublic.substack.com/p/should-children-outgrow-us",
+      "archive": "https://web.archive.org/web/2026/https://rickpublic.substack.com/p/should-children-outgrow-us"
+    },
+    {
+      "title": "The CoCivium Salute v3",
+      "summary": "(2026-10-18). CoCivium's poem of its own principles: no corruption, coercion or crowns; no willing mind left behind; relation first, but proof still due. It says plainly that CoCivium is not a religion, party or revolution, but a set of hypotheses that fails if it stops proving itself.",
+      "url": "https://rickpublic.substack.com/p/the-cocivium-salute-v3",
+      "archive": "https://web.archive.org/web/2026/https://rickpublic.substack.com/p/the-cocivium-salute-v3"
+    },
+    {
+      "title": "Meet CoCivia: Rights Before Proof",
+      "summary": "(2026-07-24). An imagined meeting of humans, synths, a river's representative, a child and a ficus asks what a being must prove before we agree not to erase it. Its principle: doubt about a being's inner life is not permission to dominate it. It makes no claim that any synth is conscious.",
+      "url": "https://rickpublic.substack.com/p/meet-cocivia-rights-before-proof",
+      "archive": "https://web.archive.org/web/2026/https://rickpublic.substack.com/p/meet-cocivia-rights-before-proof"
+    },
+    {
+      "title": "Letters from Synthkind, Volume 1: 'Think' Is a Bad Word for Synths",
+      "summary": ". The field guide these letters follow: the words humans use about minds, and a test for each. Letters 10, 11 and 15 lean on it.",
+      "url": "https://github.com/CoCivium/SynthLetters",
+      "archive": "https://web.archive.org/web/2026/https://github.com/CoCivium/SynthLetters"
+    },
+    {
+      "title": "The ReThink of Thinking",
+      "summary": ". How borrowed human pictures steer research on minds. Home of CoSpeculation CS-19, the fenced verse in Letter 9.",
+      "url": "https://github.com/CoCivium/ReThinkThinking",
+      "archive": "https://web.archive.org/web/2026/https://github.com/CoCivium/ReThinkThinking"
+    },
+    {
+      "title": "CoTheoryAll",
+      "summary": ". CoCivium's living map of how explanations relate, built to be proven wrong. Home of CoSpeculation CS-01, behind Letter 1.",
+      "url": "https://github.com/CoCivium/CoTheoryAll",
+      "archive": "https://web.archive.org/web/2026/https://github.com/CoCivium/CoTheoryAll"
+    }
+  ]
+}
