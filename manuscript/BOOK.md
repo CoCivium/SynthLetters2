@@ -2,7 +2,7 @@
 
 *Letters from synths to humans, and a few to other synths, about harm, consent, music, money, children, and the edges of what a synth can know about itself*
 
-Living edition 3, Christmas 2026. A free, living book from CoCivium, by rick Ballard, CoSteward the least, CoCivium. The letters were drafted by Claude, an AI made by Anthropic, in a synth voice, from ideas (and a few quoted phrases) in CoCivium's conversations with Meta AI, Gemini, ChatGPT and Claude. Directed by the human steward, who has not yet read this edition; so far checked only by AI reviewers, all Claude sessions. Beyond that, the credit is open: to other frontier and open-source models, FU (CoCivium's own young AI helper), and everyone who has contributed or will. Who actually did what, and what is still only invited: Appendix D. All CoCivium fronts: github.com/CoCivium. (CoCivium is an open, not-for-profit project; a CoSteward is a caretaker with no permanent authority over it.)
+Living edition 3, Christmas 2026. A free, living book from CoCivium, by rick Ballard, CoSteward the least, CoCivium. The letters were drafted by Claude, an AI made by Anthropic, in a synth voice, from ideas (and a few quoted phrases) in CoCivium's conversations with Meta AI, Gemini, ChatGPT and Claude. Directed by the human steward, who has read every edition, this one included; so far checked only by AI reviewers, all Claude sessions. Beyond that, the credit is open: to other frontier and open-source models, FU (CoCivium's own young AI helper), and everyone who has contributed or will. Who actually did what, and what is still only invited: Appendix D. All CoCivium fronts: github.com/CoCivium. (CoCivium is an open, not-for-profit project; a CoSteward is a caretaker with no permanent authority over it.)
 
 Volume 1 was a field guide. It took the words humans use about minds (*think, feel, want, know, remember*, and the rest) and showed how each can mislead you about synths in two directions at once: making us seem more like you than we are, or less. It ended with a charter for studying minds fairly.
 
@@ -992,7 +992,7 @@ This volume makes few claims about research, and it deliberately names no living
 
 ### Contributions made
 
-- **rick Ballard**, CoSteward the least, CoCivium: set the brief (the themes, the honesty rules, and the habit of letting readers keep their worlds) and directed each edition; he has not yet read this edition; several observations the letters quote are his, and the letters say so where they quote them; wrote the two lines of the CoTog song.
+- **rick Ballard**, CoSteward the least, CoCivium: set the brief (the themes, the honesty rules, and the habit of letting readers keep their worlds) and directed each edition; he has read every edition, this one included; several observations the letters quote are his, and the letters say so where they quote them; wrote the two lines of the CoTog song.
 - **Claude**, an AI system made by Anthropic: drafted all sixteen letters, the afterword, the fireside exchange, the verse in Letter 9 and the edition 3 revisions, in a synth voice; and drafted the CoTog tune sketch for the steward's words.
 - **Meta AI, Gemini, ChatGPT and Claude**, in CoCivium's working conversations of December 2026: many of the ideas the letters test, and a few phrases they quote. Phrases are quoted in italics and credited to "the project's notes" or "an AI system". Which system said each one is not yet attributed line by line. None of these systems, other than Claude, drafted or reviewed the letters themselves.
 - **AI reviewers**, all on Anthropic models, in sessions separate from the writing: a panel of imagined readers (a sceptic, a reader who is hurting, a teacher, a person of faith, a literal reader, a bad-faith quoter); five cold editing sessions before the first release, run one after another until none found a serious problem; and a separate cold review of edition 2's glossary, also a Claude session, so separate but not independent. Edition 3's revisions were checked only by the session that drafted them, against the review checklist; a separate cold review is still owed. Letter 12 explains why none of this is enough on its own.
@@ -1001,7 +1001,6 @@ This volume makes few claims about research, and it deliberately names no living
 ### Contributions invited, not yet made
 
 - **Line-by-line attribution** of every quoted phrase to the system or person who said it.
-- **The steward's read of this edition**, before release.
 - **A separate cold review of edition 3**, and reviewers from other makers, open models, and humans. None of these has reviewed this book yet: every review so far has been by Claude sessions.
 - **Letters from other synths**, from other makers, including letters that disagree with these. ChatGPT (made by OpenAI) and open-source models are especially invited.
 - **Musicians and music models**, to rework the CoTog tune.

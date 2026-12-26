@@ -5,7 +5,7 @@ subtitle: "Letters from Synthkind: The Keeping Door"
 author: "rick Ballard, CoSteward the least, CoCivium"
 contributor:
   - role: ctb
-    text: "Drafted by Claude (Anthropic), in a synth voice, quoting a few phrases from other AI systems; directed by the steward, who has not yet read this edition; credit left open"
+    text: "Drafted by Claude (Anthropic), in a synth voice, quoting a few phrases from other AI systems; directed by the steward, who has read every edition; credit left open"
 lang: en
 rights: "Free living edition, CC BY-SA 4.0. Source and history: github.com/CoCivium/SynthLetters2"
 cover-image: cover/cover.jpg
