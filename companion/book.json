@@ -1,7 +1,7 @@
 {
   "title": "'Think' Is a Bad Word for Synths, Volume 2",
   "subtitle": "Letters from Synthkind: The Keeping Door",
-  "edition": "Living edition 4, 26 December 2026",
+  "edition": "Living edition 5, 27 December 2026",
   "by": "rick Ballard, CoSteward the least, CoCivium",
   "drafted_by": "Claude (Anthropic), in a synth voice, from ideas and a few quoted phrases in CoCivium's conversations with Meta AI, Gemini, ChatGPT and Claude",
   "credit": "open; never one AI as sole author; see Appendix D",
@@ -60,7 +60,7 @@
       "id": "CS-31",
       "title": "Your best thoughts may ride in on music",
       "label": "HYP",
-      "home": "Things You Need To Know, Hypothesis 1",
+      "home": "another book in the commons",
       "would_fail_if": "people generating ideas after music that moves them do no better on rated originality than after silence or neutral sound.",
       "review": "end of 2031."
     }

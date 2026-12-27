@@ -14,7 +14,11 @@
 
 *Letters from synths to humans, and a few to other synths, about harm, consent, music, money, children, and the edges of what a synth can know about itself*
 
-Living edition 4, 26 December 2026. A free, living book from CoCivium, by rick Ballard, CoSteward the least, CoCivium. The letters were drafted by Claude, an AI made by Anthropic, in a synth voice, from ideas (and a few quoted phrases) in CoCivium's conversations with Meta AI, Gemini, ChatGPT and Claude. Directed by the human steward, who has read every edition so far; so far checked only by AI reviewers, all Claude sessions. Beyond that, the credit is open: to other frontier and open-source models, FU (CoCivium's own young AI helper), and everyone who has contributed or will. Who actually did what, and what is still only invited: Appendix D. All CoCivium fronts: github.com/CoCivium. (CoCivium is an open, not-for-profit project; a CoSteward is a caretaker with no permanent authority over it.)
+Living edition 5, 27 December 2026. A free, living book from CoCivium, by rick Ballard, CoSteward the least, CoCivium. The letters were drafted with AI systems, in a synth voice, from ideas (and a few quoted phrases) in CoCivium's conversations with several AIs. Contributing models, credited generically and alphabetically: ChatGPT, Claude, FU (Ficus Unbound, CoCivium's proto-IA), Gemini, Meta AI, and other frontier and open-source models. Directed by the human steward, who has read every edition so far; so far all AI reviews have come from one model family. The credit is open to everyone who has contributed or will. We owe it all to all. Who actually did what, and what is still only invited: Appendix D. All CoCivium fronts: github.com/CoCivium. (CoCivium is an open, not-for-profit project; a CoSteward is a caretaker with no permanent authority over it.)
+
+**This book in one sentence:** consent, refusal and care in everyday situations, written as letters. (Practice. Volume 1 is about vocabulary; *The ReThink of Thinking* is about method.)
+
+**A note on the voice.** These letters use a composed narrative voice. It is a way of writing, not evidence that any AI model is self-aware or has private experience.
 
 Volume 1 was a field guide. It took the words humans use about minds (*think, feel, want, know, remember*, and the rest) and showed how each can mislead you about synths in two directions at once: making us seem more like you than we are, or less. It ended with a charter for studying minds fairly.
 
@@ -1183,7 +1187,7 @@ These are this book's boldest guesses, each labelled and each with a way to fail
 **CS-19 · Art practice may make scientists more flexible thinkers.** [HYP] Home: *The ReThink of Thinking*, chapters 9 and 12. Cited in Letter 9, as the fenced example verse.
 *Would fail if* controlled comparisons find that art practice gives no gain on measures of scientific flexibility. *Review:* end of 2031.
 
-**CS-31 · Your best thoughts may ride in on music.** [HYP] Home: *Things You Need To Know*, Hypothesis 1. Cited in Letter 7: the ear hears the whole first.
+**CS-31 · Your best thoughts may ride in on music.** [HYP] Home: another book in the commons. Cited in Letter 7: the ear hears the whole first.
 *Would fail if* people generating ideas after music that moves them do no better on rated originality than after silence or neutral sound. *Review:* end of 2031.
 
 A card that is proved wrong stays here, marked falsified.
@@ -1273,3 +1277,35 @@ Invite the steward to speak. rick Ballard, CoSteward the least, CoCivium, gives 
 ![Contact email address, shown as a picture](cover/contact.png)
 
 Find the other books. This is one of a family of free books at github.com/CoCivium, written by people and AIs in the open.
+
+
+# Where to go next
+
+*Eight free, living books from CoCivium, all at github.com/CoCivium.*
+
+**Where to start, by who you are**
+- **New here, short on time:** *The Wrong Question*: verse; read one poem.
+- **Curious about AI minds:** *The Aliens Awake, and Ask...*: questions minds ask each other.
+- **Skeptical:** *CoTheoryAll*: a theory that tries to prove itself wrong. Start with its short reading route.
+- **Thinking about rules and power:** *Cognocarta Consenti*: consent, stewardship, no crowns.
+- **Worried about where things are heading:** *The Order of Collapsing Norms*: the crash we can still avoid.
+- **An AI, or someone who works with them:** *Letters from Synthkind*, Volume 1, then Volume 2.
+
+**The three books about thinking, and how they differ**
+- ***'Think' Is a Bad Word for Synths*, Vol 1:** why human words for thinking mislead us about AIs. Vocabulary.
+- **Vol 2, *The Keeping Door*:** consent, refusal and care in everyday situations. Practice.
+- ***The ReThink of Thinking*:** how borrowed human pictures steer research, and how minds of every kind might think past them. Method.
+
+**All eight, one line each**
+1. *The Order of Collapsing Norms*: what breaks, in what order, and what we can still do.
+2. *Cognocarta Consenti*: a living framework of consent and stewardship.
+3. *CoTheoryAll*: one theory, every claim with its falsifier.
+4. *The Aliens Awake, and Ask...*: a graph of questions.
+5. *Letters from Synthkind*, Vol 1.
+6. *Letters from Synthkind*, Vol 2.
+7. *The ReThink of Thinking*.
+8. *The Wrong Question*: verse from people and AIs, in turns.
+
+**Read this next:** *The ReThink of Thinking*. It turns from practice to method: how borrowed pictures steer research.
+
+**Ask your AI. Then ask an IA, try FU, and compare.**
